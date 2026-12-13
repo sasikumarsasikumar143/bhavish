@@ -1,5 +1,4 @@
 import bhavishPortrait from '../assets/photos/bhavish-portrait.jpg';
-import bhavishSmile from '../assets/photos/bhavish-smile.jpg';
 import bhavishMilestone from '../assets/photos/bhavish-milestone.jpg';
 import swethaPhoto from '../assets/photos/swetha.jpg';
 import arunkumarPhoto from '../assets/photos/arunkumar.jpg';
