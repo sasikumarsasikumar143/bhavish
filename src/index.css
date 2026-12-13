@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-ivory: #faf6f0;
+  --color-cream: #f5ede1;
+  --color-champagne: #c9a25e;
+  --color-champagne-light: #e7cfa0;
+  --color-champagne-dark: #9c783b;
+  --color-blush: #f6dfe4;
+  --color-powder-blue: #dde9f4;
+  --color-royal-ink: #252940;
+  --color-warm-taupe: #6b5e53;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #faf6f0;
+    color: #252940;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(circle at 12% 14%, rgba(246, 223, 228, 0.55) 0%, transparent 42%),
+      radial-gradient(circle at 88% 20%, rgba(221, 233, 244, 0.65) 0%, transparent 44%),
+      radial-gradient(circle at 50% 65%, rgba(231, 207, 160, 0.24) 0%, transparent 55%),
+      linear-gradient(180deg, #fffdf9 0%, #faf6f0 48%, #f5ede1 100%);
+    background-attachment: fixed;
+  }
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.font-script-luxury {
+  font-family: var(--font-script);
+}
+
+.glass-luxury {
+  background: rgba(255, 253, 249, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(201, 162, 94, 0.28);
+  box-shadow:
+    0 20px 50px -15px rgba(37, 41, 64, 0.08),
+    0 4px 18px -4px rgba(201, 162, 94, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #9c783b 0%, #c9a25e 38%, #e4c686 55%, #9c783b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-shimmer-border {
+  position: relative;
+}
+
+.gold-shimmer-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(135deg, rgba(201, 162, 94, 0.7), rgba(255, 253, 249, 0.9), rgba(201, 162, 94, 0.6));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Hide scrollbars cleanly in horizontal mobile gallery */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}
